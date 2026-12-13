@@ -1,0 +1,10 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Arquivos temporários e logs
+*.log
+.DS_Store
+Thumbs.db
